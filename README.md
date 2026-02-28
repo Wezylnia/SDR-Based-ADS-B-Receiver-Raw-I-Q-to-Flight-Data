@@ -8,10 +8,11 @@ Live-decoded flights are served over a built-in HTTP API and visualized on an in
 
 ## Demo
 
-![FlightRadar Web UI](<img width="1919" height="847" alt="Ekran görüntüsü 2026-02-28 153516" src="https://github.com/user-attachments/assets/20795201-6690-4a0b-b78e-d0146fa05b8f" />
-)
+<img width="1919" height="847" alt="Ekran görüntüsü 2026-02-28 153516" src="https://github.com/user-attachments/assets/f0344cc3-651b-4869-bf54-47d22fe57ef0" />
 
 Two real aircraft decoded live over Sakarya, Turkey:
+<img width="325" height="313" alt="image" src="https://github.com/user-attachments/assets/75c0022d-14f0-4f86-bf53-e8ab6c6538a7" />
+<img width="266" height="241" alt="image" src="https://github.com/user-attachments/assets/0f4eb2d1-f2b7-4453-8dbd-1feb7435f650" />
 
 ```
 [MSG] ICAO:4BAB46 DF:17 TC:11 ALT:2700 m
