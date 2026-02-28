@@ -8,7 +8,8 @@ Live-decoded flights are served over a built-in HTTP API and visualized on an in
 
 ## Demo
 
-![FlightRadar Web UI](docs/screenshot.png)
+![FlightRadar Web UI](<img width="1919" height="847" alt="Ekran görüntüsü 2026-02-28 153516" src="https://github.com/user-attachments/assets/20795201-6690-4a0b-b78e-d0146fa05b8f" />
+)
 
 Two real aircraft decoded live over Sakarya, Turkey:
 
